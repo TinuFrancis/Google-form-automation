@@ -2,8 +2,14 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Test Suite for Buildout">
     <test name = "Test Cases for Buildout">
+       <parameter name = "name" value = "Crio Learner" />
+       <parameter name = "why" value = "I want to be the best QA Engineer! " />
+       <parameter name = "expYear" value = "3" />
+       <parameter name = "skills" value = "Java, Selenium, TestNG" />
+       <parameter name = "prefixString" value = "Mr" />
+       <parameter name = "days" value = "7" />
        <classes>          
             <class name="demo.TestCases"></class>
-        </classes>
+       </classes>
     </test>
 </suite>
