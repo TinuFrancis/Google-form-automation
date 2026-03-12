@@ -132,10 +132,15 @@ public class TestCases {
 
             Thread.sleep(5000);
 
+            //Click on submit button
             WebElement submitButton = driver.findElement(By.xpath("//span[text()='Submit']"));
             submitButton.click();
 
+            Thread.sleep(3000);
 
+            //Print the message
+            WebElement finalMessage = driver.findElement(By.className("vHW8K"));
+            System.out.println(finalMessage.getText());
 
         }catch (Exception e){
             e.printStackTrace();
